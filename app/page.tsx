@@ -1,3 +1,4 @@
+import Link from "next/dist/client/link";
 import React from "react";
 
 export default function HomePage() {
@@ -8,18 +9,18 @@ export default function HomePage() {
                 Your welcome to look around. but this is just a recipe app for my favorite meals and snacks.
             </p>
             <div className="flex gap-6">
-                <a
-                    href="#recipes"
+                <Link
+                    href="/recipes"
                     className="px-6 py-3 bg-orange-500 text-white rounded shadow hover:bg-orange-600 transition"
                 >
                     View Recipes
-                </a>
-                <a
+                </Link>
+                <Link
                     href="#add"
                     className="px-6 py-3 bg-white border border-orange-500 text-orange-500 rounded shadow hover:bg-orange-100 transition"
                 >
                     Add New Recipe
-                </a>
+                </Link>
             </div>
         </main>
     );
